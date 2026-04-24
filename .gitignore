@@ -1,0 +1,34 @@
+# Local IDE/project state
+.idea/
+*.iml
+
+# Android/Gradle build output
+.gradle/
+build/
+**/build/
+local.properties
+
+# Java/Kotlin build artifacts
+*.class
+*.apk
+*.aab
+
+# Node/Expo dependencies and output
+node_modules/
+.expo/
+.expo-export-check/
+dist/
+web-build/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Local tooling state
+.superpowers/
+
+# Local diagnostics
+window_dump.xml
+
+# OS files
+.DS_Store
+Thumbs.db

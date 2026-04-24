@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.COMP1786_MAIN" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.COMP1786_MAIN" parent="Base.Theme.COMP1786_MAIN" />
+
+    <!-- Login screen uses a no-action-bar variant -->
+    <style name="Theme.Comp1786_Login" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="android:windowBackground">#F5F5F5</item>
+    </style>
+</resources>

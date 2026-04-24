@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">COMP1786_MAIN</string>
+
+    <!-- Expense Form -->
+    <string name="expense_date">Date of Expense *</string>
+    <string name="expense_amount">Amount *</string>
+    <string name="expense_currency">Currency *</string>
+    <string name="expense_type">Expense Type *</string>
+    <string name="expense_payment_method">Payment Method *</string>
+    <string name="expense_claimant">Claimant *</string>
+    <string name="expense_status">Payment Status *</string>
+    <string name="expense_description">Description (optional)</string>
+    <string name="expense_location">Location (optional)</string>
+    <string name="btn_save_expense">Save Expense</string>
+    <string name="btn_update_expense">Update Expense</string>
+    <string name="expense_saved">Expense saved!</string>
+    <string name="expense_updated">Expense updated!</string>
+    <string name="expense_deleted">Expense deleted!</string>
+    <string name="no_expenses">No expenses found for this project.</string>
+    <string name="confirm_delete_expense">Delete this expense?</string>
+    <string name="view_expenses">View Expenses</string>
+
+    <!-- Advanced Search -->
+    <string name="search_hint">Search by name or description…</string>
+    <string name="advanced_search_toggle">Filters</string>
+    <string name="hide_filters">Hide Filters</string>
+    <string name="filter_by_status">Filter by Status</string>
+    <string name="filter_by_manager">Filter by Manager</string>
+    <string name="filter_by_date_range">Filter by Start Date Range</string>
+    <string name="date_from">From (DD/MM/YYYY)</string>
+    <string name="date_to">To (DD/MM/YYYY)</string>
+    <string name="apply_filters">Apply</string>
+    <string name="clear_filters">Clear</string>
+    <string name="search_no_results">No projects match your search.</string>
+    <string name="search_results_count">%d result(s) found</string>
+    <string name="all_statuses">All Statuses</string>
+</resources>
